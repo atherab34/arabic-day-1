@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta property="og:title" content="اليوم العالمي للغة العربية">
 <meta property="og:description" content="شاركينا الاحتفاء بألعاب تفاعلية">
-<meta property="og:image" content="https://atherab34.github.io/arabic-day/cover.jpg">
-<meta property="og:url" content="https://atherab34.github.io/arabic-day/">
+<meta property="og:image" content="https://atherab34.github.io/arabic-day-1/cover.jpg">
+<meta property="og:url" content="https://atherab34.github.io/arabic-day-1/">
 <title>اليوم العالمي للغة العربية</title>
 <meta name="claude:search" content="منصة ألعاب تفاعلية للاحتفاء باليوم العالمي للغة العربية في 18 ديسمبر. تلعب الطالبة بالونات الحروف وترتيب المكعبات وإكمال الكلمة ثم تحصل على شهادة باسمها.">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;800&display=swap" rel="stylesheet">
@@ -127,7 +127,7 @@ t('المعلمة',1025,20,'#777',620);t('نجد شوك',1062,30,'#d6457a',620);
 const png=c=>new Blob([Uint8Array.from(atob(c.toDataURL().split(',')[1]),k=>k.charCodeAt(0))],{type:'image/png'});
 async function save(c){if(!dl){const a=document.createElement('a');a.href=URL.createObjectURL(png(c));a.download='arabic-day.png';a.click();say('إذا ما انحفظت الصورة خذي لقطة شاشة');return}try{await dl.save({filename:'arabic-day.png',data:png(c)});say('تم تجهيز الصورة للحفظ')}catch(e){say('لم يتم الحفظ')}}
 // ضعي رابط موقعك بين علامتي التنصيص
-const SITE='https://atherab34.github.io/arabic-day/';
+const SITE='https://atherab34.github.io/arabic-day-1/';
 const siteLink=()=>SITE||(/claude/.test(location.hostname)?'https://claude.ai/artifact/7j7La4DdY3FS9D9Ky2X2Ke':location.protocol.startsWith('http')?location.href.split('#')[0]:'');
 async function share(c){const url=siteLink();if(!url){say('ارفعي الملف على موقع أولاً ليكون له رابط');return}
 const text='شاركينا الاحتفاء باليوم العالمي للغة العربية عبر الرابط:\n'+url,files=[new File([png(c)],'arabic-day.png',{type:'image/png'})];
